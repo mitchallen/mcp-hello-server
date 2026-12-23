@@ -6,6 +6,15 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [0.4.18] - 2026-12-23
+
+Automated dependency release; no code changes.
+
+### Changed
+
+- deps: bump fastmcp from 4.2.8 to 4.2.10 in the python-minor-patch group (#84)
+- ci: bump github/codeql-action from 4.39.6 to 4.39.7 in the actions-minor-patch group (#85)
+
 ## [0.4.17] - 2026-12-16
 
 Automated dependency release; no code changes.
@@ -374,7 +383,8 @@ Security rebuild; no code, dependency or behavior changes.
     personalize the message.
 - CI test/bdd workflows and GHCR + Docker Hub publish workflows.
 
-[unreleased]: https://github.com/mitchallen/mcp-hello-server/compare/v0.4.17...HEAD
+[unreleased]: https://github.com/mitchallen/mcp-hello-server/compare/v0.4.18...HEAD
+[0.4.18]: https://github.com/mitchallen/mcp-hello-server/compare/v0.4.17...v0.4.18
 [0.4.17]: https://github.com/mitchallen/mcp-hello-server/compare/v0.4.16...v0.4.17
 [0.4.16]: https://github.com/mitchallen/mcp-hello-server/compare/v0.4.15...v0.4.16
 [0.4.15]: https://github.com/mitchallen/mcp-hello-server/compare/v0.4.14...v0.4.15
